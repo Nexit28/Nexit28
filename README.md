@@ -1,20 +1,18 @@
-<h1 align="center">Farid Megherat</h1>
+# Farid Megherat
 
-<p align="center"><strong>Administration Linux · Automatisation Bash · Développement web</strong></p>
+**Étudiant ingénieur à l’UTT · Systèmes, réseaux et automatisation Bash**
 
-Je mets en pratique ces sujets avec des projets concrets, de la configuration d’un serveur SSH sur Ubuntu à la création d’un site avec un quiz interactif.
+Je m’intéresse au DevOps et au cloud. Mes projets partent du concret : administrer une VM Ubuntu, automatiser des tâches en Bash et comprendre comment les utilisateurs et les machines communiquent.
 
-## À la une
+Je recherche un **stage de six mois à partir de septembre 2027** en systèmes, réseaux ou infrastructure.
 
-> [!NOTE]
-> **Atelier Capgemini · Orvanne**  
-> J’ai participé à ce projet d’équipe qui transforme des expressions de besoin en spécifications Kiro. L’équipe a produit huit spécifications et une démo interactive.  
-> [Voir mon fork](https://github.com/Nexit28/atelier_capgemeni) · [Voir le dépôt d’origine](https://github.com/amineatmn/atelier_capgemeni)
+## Projets à la une
 
-## Mes projets
+- **[RVSH](https://github.com/Nexit28/rvsh-2026) · Décembre 2026**  
+  Simulation en Bash de plusieurs machines dans un même environnement Linux. Le shell gère les sessions, les droits d’accès et la messagerie entre utilisateurs.
+- **[Laboratoire Linux](https://github.com/Nexit28/linux-admin-lab) · Octobre 2026**  
+  Administration d’une VM Ubuntu sous VirtualBox : gestion des utilisateurs et permissions, accès SSH par clé et désactivation de l’authentification SSH par mot de passe.
+- **[Orvanne](https://github.com/Nexit28/atelier_capgemeni) · Novembre 2026**  
+  Atelier d’équipe Capgemini aux Data Days de l’UTT. L’équipe a produit huit spécifications avec Kiro et une démo qui permet de retrouver les passages à l’origine d’un conflit. [Dépôt d’origine](https://github.com/amineatmn/atelier_capgemeni).
 
-| Projet | Ce que tu y trouveras |
-| --- | --- |
-| [Laboratoire Linux](https://github.com/Nexit28/linux-admin-lab) | Une VM Ubuntu sous VirtualBox, une configuration SSH par clé et un script Bash pour vérifier l’état du système. |
-| [Analyseur de dossiers](https://github.com/Nexit28/analyse-dossiers) | Un script Bash qui compte les fichiers et répertoires, recherche un fichier et produit un rapport. |
-| [Rocky IV](https://github.com/Nexit28/dev_site_internet) | Un site universitaire en HTML, CSS et JavaScript, avec galerie, navigation adaptée aux petits écrans et quiz. |
+[LinkedIn](https://www.linkedin.com/in/farid-megherat-b39638363/)
